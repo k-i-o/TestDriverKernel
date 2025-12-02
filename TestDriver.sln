@@ -3,9 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36212.18
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "um", "um\um.vcxproj", "{78D2A14C-B1C2-4E41-A2E6-AB86706CA817}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cheat", "cheat\um.vcxproj", "{78D2A14C-B1C2-4E41-A2E6-AB86706CA817}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "km", "km\km.vcxproj", "{9672A593-2627-B990-DF1E-6F6FC5A359F7}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "kernel_driver", "kernel_driver\km.vcxproj", "{9672A593-2627-B990-DF1E-6F6FC5A359F7}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "target_test", "target_test\target_test.vcxproj", "{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,6 +37,14 @@ Global
 		{9672A593-2627-B990-DF1E-6F6FC5A359F7}.Release|x86.ActiveCfg = Release|x64
 		{9672A593-2627-B990-DF1E-6F6FC5A359F7}.Release|x86.Build.0 = Release|x64
 		{9672A593-2627-B990-DF1E-6F6FC5A359F7}.Release|x86.Deploy.0 = Release|x64
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Debug|x64.ActiveCfg = Debug|x64
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Debug|x64.Build.0 = Debug|x64
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Debug|x86.ActiveCfg = Debug|Win32
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Debug|x86.Build.0 = Debug|Win32
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Release|x64.ActiveCfg = Release|x64
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Release|x64.Build.0 = Release|x64
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Release|x86.ActiveCfg = Release|Win32
+		{0E69EB87-CFC2-4B05-81F1-EDCF9D967B9B}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

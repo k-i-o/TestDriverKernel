@@ -8,7 +8,7 @@ Class       = System ; TODO: specify appropriate Class
 ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318} ; TODO: specify appropriate ClassGuid
 Provider    = %ManufacturerName%
 CatalogFile = km.cat
-DriverVer = 11/30/2025,20.2.19.79
+DriverVer = 12/03/2025,0.35.24.866
 PnpLockdown = 1
 
 [DestinationDirs]
@@ -18,7 +18,7 @@ DefaultDestDir = 13
 1 = %DiskName%,,,""
 
 [SourceDisksFiles]
-km.sys = 1,,
+kernel_driver.sys = 1,,
 
 ;*****************************************
 ; Install Section
@@ -34,7 +34,7 @@ km.sys = 1,,
 CopyFiles = File_Copy
 
 [File_Copy]
-km.sys
+kernel_driver.sys
 
 ;-------------- Service installation
 [km_Device.NT.Services]
@@ -46,7 +46,7 @@ DisplayName    = %km.SVCDESC%
 ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
 StartType      = 3               ; SERVICE_DEMAND_START
 ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
-ServiceBinary  = %13%\km.sys
+ServiceBinary  = %13%\kernel_driver.sys
 
 [km_Device.NT.Wdf]
 KmdfService = km, km_wdfsect
